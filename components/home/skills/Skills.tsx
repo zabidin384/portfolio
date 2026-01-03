@@ -43,13 +43,13 @@ export const skillsData = [
 	{ name: "Shadcn", icon: <SiShadcnui />, url: "https://ui.shadcn.com/" },
 	{ name: "Github", icon: <SiGithub />, url: "https://github.com/" },
 	{ name: "Postman", icon: <SiPostman />, url: "https://www.postman.com/" },
-	{ name: "Figma", icon: <SiFigma />, url: "" },
-	{ name: "Redux", icon: <SiRedux />, url: "" },
-	{ name: "React Query", icon: <SiReactquery />, url: "" },
-	{ name: "Axios", icon: <SiAxios />, url: "" },
-	{ name: "JWT", icon: <SiJsonwebtokens />, url: "" },
-	{ name: "React Table", icon: <SiReacttable />, url: "" },
-	{ name: "Eslint", icon: <SiEslint />, url: "" },
+	{ name: "Figma", icon: <SiFigma />, url: "https://www.figma.com/" },
+	{ name: "Redux", icon: <SiRedux />, url: "https://react-redux.js.org/" },
+	{ name: "React Query", icon: <SiReactquery />, url: "https://tanstack.com/query/latest" },
+	{ name: "Axios", icon: <SiAxios />, url: "https://axios-http.com/" },
+	{ name: "JWT", icon: <SiJsonwebtokens />, url: "https://www.jwt.io/" },
+	{ name: "React Table", icon: <SiReacttable />, url: "https://tanstack.com/table/latest" },
+	{ name: "Eslint", icon: <SiEslint />, url: "https://eslint.org/" },
 ];
 
 const Skills = () => {
